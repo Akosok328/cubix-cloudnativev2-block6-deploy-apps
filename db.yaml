@@ -8,13 +8,18 @@ image:
 configMap:
   enabled: true
   as: file
+  
+secret:
+- envName: SPRING_DATASOURCE_PASSWORD
+  secretName: db-password
+  secretKey: password
 
 env:
 #- name: SPRING_DATASOURCE_URL
 #  value: jdbc:postgresql://postgresql:5432/postgres
 #- name: SPRING_DATASOURCE_USERNAME
 #  value: user
-- name: SPRING_DATASOURCE_PASSWORD
+# - name: SPRING_DATASOURCE_PASSWORD
   #value: <<SET WITH INSTALLATION>>
 
 ingress:
